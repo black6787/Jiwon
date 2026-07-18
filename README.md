@@ -1,2 +1,3 @@
-# Jiwon
-My personal repository.
+# About me.
+
+I'm beginner.
